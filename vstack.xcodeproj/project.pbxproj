@@ -11,6 +11,8 @@
 		DCCB2B692E5096540016221E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCCB2B682E5096540016221E /* ContentView.swift */; };
 		DCCB2B6B2E5096570016221E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DCCB2B6A2E5096570016221E /* Assets.xcassets */; };
 		DCCB2B6E2E5096570016221E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DCCB2B6D2E5096570016221E /* Preview Assets.xcassets */; };
+		DCCB2B762E5098490016221E /* imageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCCB2B752E5098490016221E /* imageView.swift */; };
+		DCCB2B782E5098AF0016221E /* mapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCCB2B772E5098AF0016221E /* mapView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +21,8 @@
 		DCCB2B682E5096540016221E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		DCCB2B6A2E5096570016221E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		DCCB2B6D2E5096570016221E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		DCCB2B752E5098490016221E /* imageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = imageView.swift; sourceTree = "<group>"; };
+		DCCB2B772E5098AF0016221E /* mapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = mapView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +57,7 @@
 			children = (
 				DCCB2B662E5096540016221E /* vstackApp.swift */,
 				DCCB2B682E5096540016221E /* ContentView.swift */,
+				DCCB2B742E5098240016221E /* views */,
 				DCCB2B6A2E5096570016221E /* Assets.xcassets */,
 				DCCB2B6C2E5096570016221E /* Preview Content */,
 			);
@@ -65,6 +70,15 @@
 				DCCB2B6D2E5096570016221E /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		DCCB2B742E5098240016221E /* views */ = {
+			isa = PBXGroup;
+			children = (
+				DCCB2B752E5098490016221E /* imageView.swift */,
+				DCCB2B772E5098AF0016221E /* mapView.swift */,
+			);
+			path = views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -139,6 +153,8 @@
 			files = (
 				DCCB2B692E5096540016221E /* ContentView.swift in Sources */,
 				DCCB2B672E5096540016221E /* vstackApp.swift in Sources */,
+				DCCB2B782E5098AF0016221E /* mapView.swift in Sources */,
+				DCCB2B762E5098490016221E /* imageView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
